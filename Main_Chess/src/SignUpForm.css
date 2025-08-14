@@ -1,0 +1,58 @@
+/* SignUpForm.css */
+
+.chess-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #1a1a1a;
+  border: 2px solid #bfa76f;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(191, 167, 111, 0.6);
+  font-family: 'Courier New', monospace;
+  color: #fff;
+  text-align: center;
+}
+
+.chess-container h2 {
+  margin-bottom: 20px;
+  color: #e0c97f;
+}
+
+.chess-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #bfa76f;
+  border-radius: 5px;
+  background-color: #2b2b2b;
+  color: #fff;
+  font-size: 16px;
+  transition: border 0.2s ease;
+}
+
+.chess-container input:focus {
+  outline: none;
+  border-color: #e0c97f;
+}
+
+.chess-container button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #444;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.chess-container button:hover {
+  background-color: #28a745; /* green on hover */
+}
+
+.chess-container p {
+  margin-top: 15px;
+  color: #ff6b6b;
+  font-weight: bold;
+}
